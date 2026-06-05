@@ -36,12 +36,12 @@ Hello! I'm **Shivangi Sahu**, a passionate software developer dedicated to build
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivangi-0111&show_icons=true&theme=tokyonight&hide_border=true&title_color=00c6ff&icon_color=7f00ff" alt="Shivangi's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivangi-0111&layout=compact&theme=tokyonight&hide_border=true&title_color=00c6ff" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-alpha.vercel.app/api?username=Shivangi-0111&show_icons=true&theme=tokyonight&hide_border=true&title_color=00c6ff&icon_color=7f00ff" alt="Shivangi's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-alpha.vercel.app/api/top-langs/?username=Shivangi-0111&layout=compact&theme=tokyonight&hide_border=true&title_color=00c6ff" alt="Top Languages" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shivangi-0111&theme=tokyonight&hide_border=true&ring=00c6ff&fire=7f00ff" alt="GitHub Streak" width="97%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shivangi-0111&theme=tokyonight&hide_border=true&ring=00c6ff&fire=7f00ff&cache_bypass=1" alt="GitHub Streak" width="97%" />
 </p>
 
 ---
