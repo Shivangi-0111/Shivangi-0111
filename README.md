@@ -41,7 +41,7 @@ Hello! I'm **Shivangi Sahu**, a passionate software developer dedicated to build
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shivangi-0111&theme=tokyonight&hide_border=true&ring=00c6ff&fire=7f00ff&cache_bypass=1" alt="GitHub Streak" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=Shivangi-0111&theme=tokyonight&hide_border=true&ring=00c6ff&fire=7f00ff&cache_bypass=2" alt="GitHub Streak" width="97%" />
 </p>
 
 ---
@@ -66,7 +66,7 @@ Hello! I'm **Shivangi Sahu**, a passionate software developer dedicated to build
 ### 🤝 Connect with Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/shivangi-sahu-0111" target="_blank">
+  <a href="https://www.linkedin.com/in/shivangi-s-5a0388258/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:shivangisahu0111@gmail.com">
